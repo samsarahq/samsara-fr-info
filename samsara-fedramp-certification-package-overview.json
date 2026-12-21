@@ -7,7 +7,7 @@
       "email": "security@samsara.com"
     },
     "version": "1.5.0",
-    "lastUpdated": "2026-12-21T17:00:00Z",
+    "lastUpdated": "2026-12-21T19:35:00Z",
     "updateSource": "Samsara Security GRC (manual update)"
   },
   "serviceIdentification": {
@@ -46,7 +46,7 @@
         "Secure Configuration Guidance"
       ],
       "url": "https://security.samsara.com/",
-      "repositoryDescription": "SAMSARA-COC Secure Configuration Guidance (version 1.0), on the trust center resources list at https://security.samsara.com/",
+      "repositoryDescription": "SAMSARA-COC Secure Configuration Guidance (version 1.1), on the trust center resources list at https://security.samsara.com/",
       "authenticationRequired": false
     },
     "additionalRepositories": [

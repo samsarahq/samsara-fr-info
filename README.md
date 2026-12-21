@@ -47,7 +47,7 @@ Not included in the FedRAMP scope: Samsara mobile apps on customer-managed phone
 Samsara provides product documentation, administrator guides and API documentation on the public documentation site; security documentation, the FedRAMP Certification Package, the SOC 2 materials and the policies and procedures listing in the trust center.
 
 - **Trust center:** https://security.samsara.com/ — Public materials are on the landing page; for gated documents select Request Access and give your name, organization and business email. FedRAMP and federal agency requesters receive standing access once their organization is verified; other requests are reviewed by Samsara Security GRC within 2 business days.
-- **Secure configuration guidance:** SAMSARA-COC Secure Configuration Guidance (version 1.0), on the trust center resources list at https://security.samsara.com/
+- **Secure configuration guidance:** SAMSARA-COC Secure Configuration Guidance (version 1.1), on the trust center resources list at https://security.samsara.com/
 - **Product website:** https://www.samsara.com/resources/connected-operations
 
 ## Maintenance
