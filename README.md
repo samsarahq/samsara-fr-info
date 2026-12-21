@@ -5,7 +5,7 @@ This repository hosts Samsara's public FedRAMP information for the **Samsara Con
 **Machine-readable file:** [`samsara-fedramp-certification-package-overview.json`](./samsara-fedramp-certification-package-overview.json)
 Conforms to the [FedRAMP Certification Package Overview schema](https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json). Served as JSON at `https://cdn.jsdelivr.net/gh/samsarahq/samsara-fr-info@main/samsara-fedramp-certification-package-overview.json`
 
-Version 1.4.0, last updated 2026-12-11. This page is generated from the JSON file by `scripts/render_readme.py`; neither file is edited by hand.
+Version 1.5.0, last updated 2026-12-21. This page is generated from the JSON file by `scripts/render_readme.py`; neither file is edited by hand.
 
 ## Cloud service offering
 
@@ -39,7 +39,7 @@ Not included in the FedRAMP scope: Samsara mobile apps on customer-managed phone
 
 | Role | Contact |
 |---|---|
-| Security | Nick Hardy, Senior Director, Security GRC and Program Management — GRC@samsara.com |
+| Security | Nick Hardy, Senior Director, Security GRC and Program Management — security@samsara.com |
 | Sales | Samsara Sales Operations — sales@samsara.com |
 
 ## Documentation and trust center
@@ -52,4 +52,4 @@ Samsara provides product documentation, administrator guides and API documentati
 
 ## Maintenance
 
-This information is reviewed and updated by the Samsara Security GRC team at least quarterly, and after any change that affects its accuracy. Questions: GRC@samsara.com.
+This information is reviewed and updated by the Samsara Security GRC team at least quarterly, and after any change that affects its accuracy. Questions: security@samsara.com.

@@ -4,10 +4,10 @@
     "responsibleOfficial": {
       "name": "Nick Hardy",
       "title": "Senior Director, Security GRC and Program Management",
-      "email": "GRC@samsara.com"
+      "email": "security@samsara.com"
     },
-    "version": "1.4.0",
-    "lastUpdated": "2026-12-11T14:00:00Z",
+    "version": "1.5.0",
+    "lastUpdated": "2026-12-21T17:00:00Z",
     "updateSource": "Samsara Security GRC (manual update)"
   },
   "serviceIdentification": {
@@ -66,7 +66,7 @@
     {
       "contactType": "Security",
       "contactName": "Nick Hardy, Senior Director, Security GRC and Program Management",
-      "contactEmail": "GRC@samsara.com"
+      "contactEmail": "security@samsara.com"
     },
     {
       "contactType": "Sales",
