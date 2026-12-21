@@ -4,10 +4,10 @@
     "responsibleOfficial": {
       "name": "Nick Hardy",
       "title": "Senior Director, Security GRC and Program Management",
-      "email": "GRC@samsara.com"
+      "email": "security@samsara.com"
     },
-    "version": "1.4.0",
-    "lastUpdated": "2026-12-11T14:00:00Z",
+    "version": "1.5.0",
+    "lastUpdated": "2026-12-21T19:35:00Z",
     "updateSource": "Samsara Security GRC (manual update)"
   },
   "serviceIdentification": {
@@ -46,7 +46,7 @@
         "Secure Configuration Guidance"
       ],
       "url": "https://security.samsara.com/",
-      "repositoryDescription": "SAMSARA-COC Secure Configuration Guidance (version 1.0), on the trust center resources list at https://security.samsara.com/",
+      "repositoryDescription": "SAMSARA-COC Secure Configuration Guidance (version 1.1), on the trust center resources list at https://security.samsara.com/",
       "authenticationRequired": false
     },
     "additionalRepositories": [
@@ -66,7 +66,7 @@
     {
       "contactType": "Security",
       "contactName": "Nick Hardy, Senior Director, Security GRC and Program Management",
-      "contactEmail": "GRC@samsara.com"
+      "contactEmail": "security@samsara.com"
     },
     {
       "contactType": "Sales",

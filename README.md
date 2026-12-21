@@ -5,7 +5,7 @@ This repository hosts Samsara's public FedRAMP information for the **Samsara Con
 **Machine-readable file:** [`samsara-fedramp-certification-package-overview.json`](./samsara-fedramp-certification-package-overview.json)
 Conforms to the [FedRAMP Certification Package Overview schema](https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json). Served as JSON at `https://cdn.jsdelivr.net/gh/samsarahq/samsara-fr-info@main/samsara-fedramp-certification-package-overview.json`
 
-Version 1.4.0, last updated 2026-12-11. This page is generated from the JSON file by `scripts/render_readme.py`; neither file is edited by hand.
+Version 1.5.0, last updated 2026-12-21. This page is generated from the JSON file by `scripts/render_readme.py`; neither file is edited by hand.
 
 ## Cloud service offering
 
@@ -39,7 +39,7 @@ Not included in the FedRAMP scope: Samsara mobile apps on customer-managed phone
 
 | Role | Contact |
 |---|---|
-| Security | Nick Hardy, Senior Director, Security GRC and Program Management — GRC@samsara.com |
+| Security | Nick Hardy, Senior Director, Security GRC and Program Management — security@samsara.com |
 | Sales | Samsara Sales Operations — sales@samsara.com |
 
 ## Documentation and trust center
@@ -47,9 +47,9 @@ Not included in the FedRAMP scope: Samsara mobile apps on customer-managed phone
 Samsara provides product documentation, administrator guides and API documentation on the public documentation site; security documentation, the FedRAMP Certification Package, the SOC 2 materials and the policies and procedures listing in the trust center.
 
 - **Trust center:** https://security.samsara.com/ — Public materials are on the landing page; for gated documents select Request Access and give your name, organization and business email. FedRAMP and federal agency requesters receive standing access once their organization is verified; other requests are reviewed by Samsara Security GRC within 2 business days.
-- **Secure configuration guidance:** SAMSARA-COC Secure Configuration Guidance (version 1.0), on the trust center resources list at https://security.samsara.com/
+- **Secure configuration guidance:** SAMSARA-COC Secure Configuration Guidance (version 1.1), on the trust center resources list at https://security.samsara.com/
 - **Product website:** https://www.samsara.com/resources/connected-operations
 
 ## Maintenance
 
-This information is reviewed and updated by the Samsara Security GRC team at least quarterly, and after any change that affects its accuracy. Questions: GRC@samsara.com.
+This information is reviewed and updated by the Samsara Security GRC team at least quarterly, and after any change that affects its accuracy. Questions: security@samsara.com.
